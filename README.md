@@ -4,7 +4,7 @@ EmbedScan shows which tools companies have on their websites, such as Jobber, Mi
 
 ## What you can ask
 
-**Check your own list.** Paste or attach up to 5,000 websites.
+**Check your own list.** Paste or attach up to 5,000 websites. EmbedScan answers from saved visits and goes to look at the rest, in one order with one maximum price.
 - "Which of these 300 websites use Jobber or Housecall Pro?"
 - "Add a column to this spreadsheet showing which leads use Mindbody."
 
@@ -50,8 +50,8 @@ An example with made-up websites:
    ```
 
    Connect EmbedScan when Claude asks. Sign in or create an account on embedscan.com in your browser.
-2. Press **Allow**. Claude can then look up tools, estimate costs and place orders with the credit already in your workspace. It can't charge your card.
-3. To check your own lists, open **Billing and access** on embedscan.com. Find this connection under **Connections**, choose **Edit permissions** and turn on **Upload private lists**. Weekly updates need **Schedule recurring work** there.
+2. Press **Allow**. Claude can then look up tools, estimate costs, save lists of websites and place orders with the credit already in your workspace. It can't charge your card.
+3. For weekly updates, open **Billing and access** on embedscan.com. Find this connection under **Connections**, choose **Edit permissions** and turn on **Schedule recurring work**. If an older connection isn't allowed to save lists, turn on **Save lists of websites** there too.
 
 The skills tell Claude to show the maximum cost and ask before each order. Without a limit, an order can use any credit in your workspace. You can set a limit in the same place.
 

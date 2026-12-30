@@ -1,1 +1,1 @@
-{"domain_set_id":"set_example","accepted_rows":3,"invalid_rows":0,"duplicate_rows":0}
+{"domain_set_id":"set_example","total_rows":3,"distinct_sites":3,"invalid_rows":0,"duplicate_rows":0,"covered_sites":2,"uncovered_sites":1,"visit_sites":1,"estimated_minutes":1,"max_cost_usd":"$0.04","max_cost_usd_micros":40000,"summary":"We already have the answer for 2 websites. We will visit the other 1 website. The most this can cost is $0.04.","funding":{"status":"ready"}}

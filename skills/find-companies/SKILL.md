@@ -10,14 +10,14 @@ argument-hint: "[how many, where, and which tool]"
 
 1. If the user says "our competitors" without naming them, ask which ones, or suggest a few and let the user choose. Search only for competitors the user has confirmed.
 2. Turn each tool name into an ID with `list_providers`. Only status `supported` can be searched. If a competitor isn't supported, say so and offer supported tools with the same `category`. Copy its exact name from the answer. Don't swap one in without asking.
-3. For a first look at one tool, call `preview_companies`. It gives the number of websites everywhere and up to 10 examples, and places no order. Its count stops at 10,000, so say "at least 10,000" there and use a quote for the total. Skip it if the user already gave a number and a place.
+3. For a first look at one tool, call `preview_companies`. It gives the number of websites everywhere and up to 10 examples, and places no order. Its count is an estimate rounded down to two digits, so say "about", and use a quote when the exact total matters. Skip it if the user already gave a number and a place.
 4. Choose one kind of search:
    - One tool: `provider_id`, with an optional `product_id`.
    - Several conditions: `uses_all`, `uses_any` and `uses_none`, each a list of company or product IDs such as `jobber`. Use `uses_any` for several competitors at once, and `uses_none` with the user's own product to leave out websites that already have it.
    - Recent changes: add `change` (`added` or `removed`) and `since`, a UTC time. Read `history_coverage` in the quote and say if it's incomplete. `removed` means the tool was gone at a later visit, not that the company canceled.
 5. For a place, add `locations`, such as `["US-TX"]`, `["Austin, TX"]` or `["Canada"]`. Give a city with its state. It goes by the address on the website. Websites with no known location are left out and counted, so tell the user how many. There is no filter for company size.
 6. For a trade, add an `industry_id` from `list_industries`. It covers only a few industries. If the user's isn't there, say so, don't use a similar one, and offer the search without it. Only websites whose trade is clear from their own pages count, so say that some are missing and give the total without the trade too.
-7. To leave out current customers and open deals, first tell the user that the list is saved privately in their workspace, and that EmbedScan may later visit those websites for its public index, which doesn't say who sent them. Send only websites, save them with `create_domain_set`, then pass `exclude_set_id`. Every row must be a valid website, or the search is refused. If saving is refused, the owner can turn on **Upload private lists** for this app on embedscan.com, under Billing and access.
+7. To leave out current customers and open deals, first tell the user that the list is saved privately in their workspace, and that EmbedScan may later visit those websites for its public index, which doesn't say who sent them. Send only websites, save them with `create_domain_set`, then pass `exclude_set_id`. Every row must be a valid website, or the search is refused. If saving is refused, the owner can turn on **Save lists of websites** for this app on embedscan.com, under Billing and access.
 8. For the next part of a list the user already has from EmbedScan, set `exclude_purchased` to true.
 
 EmbedScan can't rank companies by fit or by how ready they are to switch. If the user asks who to go after, say so and offer a place, a trade or a second tool to narrow the list.
@@ -25,7 +25,7 @@ EmbedScan can't rank companies by fit or by how ready they are to switch. If the
 ## Quote and order
 
 1. Call `quote` with operation `search_sites` and the number of websites the user wants as `limit`, up to 10,000. Read `summary` first. It gives the total, the cost and what was left out. `total_matching` is every match, and `total_basis` says whether that is exact, about right or a minimum. Pass that on. If the user only asks how many, answer with that and don't press for an order. `available_up_to_limit` stops at the limit, so never present it as the size of the market.
-2. If fewer websites exist than asked for, `max_cost_usd` shows $0.00, because the order would stop. Don't give that as the price. Show `available_up_to_limit` and what they would cost (`available_cost_usd`), and let the user choose. Then quote again with `require_full` false and use that maximum.
+2. If fewer websites exist than asked for, the order would stop, so a `max_cost_usd` of $0.00 there isn't the price. Show `available_up_to_limit` and what they would cost (`available_cost_usd`), and let the user choose. Then quote again with `require_full` false and use that maximum.
 3. Follow "Before spending credit", then call `search_sites` with the same inputs.
 
 ## Before spending credit
