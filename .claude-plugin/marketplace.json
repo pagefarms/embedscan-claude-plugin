@@ -1,0 +1,15 @@
+{
+  "name": "embedscan",
+  "description": "The EmbedScan plugin for Claude.",
+  "owner": {
+    "name": "A Page Ventures LLC",
+    "email": "heyandypage@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "embedscan",
+      "source": "./",
+      "description": "See which websites use a competitor's tool."
+    }
+  ]
+}

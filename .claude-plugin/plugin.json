@@ -1,0 +1,16 @@
+{
+  "name": "embedscan",
+  "displayName": "EmbedScan",
+  "version": "1.0.0",
+  "description": "Check your own list of websites for a competitor's tool, find companies that use one, and get weekly updates, with a dated page for each match.",
+  "author": { "name": "A Page Ventures LLC", "email": "heyandypage@gmail.com", "url": "https://embedscan.com" },
+  "homepage": "https://embedscan.com",
+  "repository": "https://github.com/pagefarms/embedscan-claude-plugin",
+  "license": "MIT",
+  "keywords": ["technographics", "competitors", "prospecting", "sales", "go-to-market"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://embedscan.com/docs/quickstart",
+  "supportUrl": "https://embedscan.com/support",
+  "privacyPolicyUrl": "https://embedscan.com/privacy",
+  "termsOfServiceUrl": "https://embedscan.com/terms"
+}

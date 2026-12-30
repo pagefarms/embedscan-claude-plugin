@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "embedscan": {
+      "type": "http",
+      "url": "https://embedscan.com/mcp"
+    }
+  }
+}
