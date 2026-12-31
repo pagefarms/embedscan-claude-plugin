@@ -1,1 +1,1 @@
-{"providers":[{"provider_id":"jobber","name":"Jobber","category":"Field service","status":"supported"}]}
+{"products":[{"product_id":"jobber.requests","provider_id":"jobber","name":"Jobber Requests","provider_name":"Jobber","category":"Field service requests and scheduling","status":"supported","aliases":[]}],"supported_product_count":171,"charged_usd_micros":0}

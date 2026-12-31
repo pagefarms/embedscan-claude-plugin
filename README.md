@@ -18,6 +18,9 @@ EmbedScan shows which tools companies have on their websites, such as Jobber, Mi
 **Get weekly updates.**
 - "Tell me each week which new websites start using Mindbody."
 
+**Pick up where you left off.**
+- "Show me the Jobber list I ordered yesterday, as a file."
+
 Not sure where to start? Ask "Set up EmbedScan".
 
 You can also call a skill by name:
@@ -39,7 +42,7 @@ An example with made-up websites:
 > | lawn.example | Jobber | lawn.example/book | Dec 28, 2026 |
 > | pipes.example | Jobber | pipes.example/contact | Dec 21, 2026 |
 >
-> Charged: $1.50. Results are saved until Jan 29, 2027.
+> Charged: $1.50. Results are saved until Jan 7, 2027.
 
 ## Set up
 
@@ -50,10 +53,10 @@ An example with made-up websites:
    ```
 
    Connect EmbedScan when Claude asks. Sign in or create an account on embedscan.com in your browser.
-2. Press **Allow**. Claude can then look up tools, estimate costs, save lists of websites and place orders with the credit already in your workspace. It can't charge your card.
-3. For weekly updates, open **Billing and access** on embedscan.com. Find this connection under **Connections**, choose **Edit permissions** and turn on **Schedule recurring work**. If an older connection isn't allowed to save lists, turn on **Save lists of websites** there too.
+2. Press **Allow**. Claude can then look up tools, estimate costs, save lists of websites, run weekly searches and place orders with the credit already in your workspace.
+3. That's all. There are no permissions or limits to set. If your credit runs out, Claude can give you a payment link, and nothing is charged until you pay there. You can also ask Claude to set up automatic top-ups. They start only after you agree to the amounts on Stripe's page.
 
-The skills tell Claude to show the maximum cost and ask before each order. Without a limit, an order can use any credit in your workspace. You can set a limit in the same place.
+The skills tell Claude to show the maximum cost and ask before ordering, unless you already named a maximum that covers it. You approve a weekly schedule once, with its limits. Each order has its own maximum, which EmbedScan enforces. Without a limit, an order can use any credit in your workspace. If you want a limit for this connection, set one on embedscan.com under **Billing and access**. Claude can't lift it. Claude can't charge a card itself. If you have turned on automatic top-ups, its spending can lead to a charge, within your monthly limit.
 
 ## What a match means
 
@@ -65,12 +68,13 @@ The tool was on the website on the date shown. It doesn't show who pays for it o
 - A set of tests in `evals/`, which use made-up websites and never contact EmbedScan.
 - One connection to `https://embedscan.com/mcp`, the EmbedScan service. It receives the websites, lists, search filters and schedules you ask Claude to send.
 
-The plugin runs no code on your computer, has no hooks and contacts no other service. EmbedScan's crawler may later visit websites you submit so its public index stays current. The index doesn't include your name, account or list. See the [privacy policy](https://embedscan.com/privacy).
+Lists you check are saved privately in your EmbedScan workspace for 7 days. The plugin runs no code on your computer, has no hooks and contacts no other service. EmbedScan's crawler may later visit websites you ask about so its public index stays current. The index doesn't include your name, account or list. See the [privacy policy](https://embedscan.com/privacy).
 
 ## If something goes wrong
 
 - **Claude can't see the tools:** open your connectors, reconnect EmbedScan and start a new chat.
-- **A list or order is refused:** change this connection's permissions or limit under **Billing and access**.
+- **An order is refused because of a limit:** you set that limit. Raise it under **Billing and access**, or connect EmbedScan again and press **Allow** to remove it completely.
+- **You lost an earlier list:** ask Claude what you ordered. Searches are kept for 7 days, and lists that needed a visit for 30.
 - **A result says unknown:** the website couldn't be checked well enough to answer. It doesn't mean the tool is absent.
 
 Help: [embedscan.com/support](https://embedscan.com/support) or heyandypage@gmail.com

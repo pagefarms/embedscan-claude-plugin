@@ -1,0 +1,1 @@
+{"operations":[{"operation_id":"op_example_list","operation":"search_sites","status":"complete","created_at":"2026-12-30T15:00:00Z","expires_at":"2027-01-06T15:00:00Z","about":"Uses Jobber Requests. In US-TX","order_cost_usd":"$0.06"}],"charged_usd_micros":0}
