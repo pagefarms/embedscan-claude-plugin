@@ -56,7 +56,7 @@ An example with made-up websites:
 2. Press **Allow**. Claude can then look up tools, estimate costs, save lists of websites, run weekly searches and place orders with the credit already in your workspace.
 3. That's all. There are no permissions or limits to set. If your credit runs out, Claude can give you a payment link, and nothing is charged until you pay there. You can also ask Claude to set up automatic top-ups. They start only after you agree to the amounts on Stripe's page.
 
-The skills tell Claude to show the maximum cost and ask before ordering, unless you already named a maximum that covers it. You approve a weekly schedule once, with its limits. Each order has its own maximum, which EmbedScan enforces. Without a limit, an order can use any credit in your workspace. If you want a limit for this connection, set one on embedscan.com under **Billing and access**. Claude can't lift it. Claude can't charge a card itself. If you have turned on automatic top-ups, its spending can lead to a charge, within your monthly limit.
+The skills tell Claude to show the maximum cost and ask before ordering, unless you already named a maximum that covers it. You approve a weekly schedule once, with its limits. Each order has its own maximum, which EmbedScan enforces. Without a limit, an order can use any credit in your workspace. If you want a limit for this connection, set one on embedscan.com under **AI apps**. Claude can't lift it. Claude can't charge a card itself. If you have turned on automatic top-ups, its spending can lead to a charge, within your monthly limit.
 
 ## What a match means
 
@@ -72,7 +72,7 @@ Lists you check are saved privately in your EmbedScan workspace for 7 days. The 
 ## If something goes wrong
 
 - **Claude can't see the tools:** open your connectors, reconnect EmbedScan and start a new chat.
-- **An order is refused because of a limit:** you set that limit. Raise it under **Billing and access**, or connect EmbedScan again and press **Allow** to remove it completely.
+- **An order is refused because of a limit:** you set that limit. Raise it under **AI apps**, or connect EmbedScan again and press **Allow** to remove it completely.
 - **You lost an earlier list:** ask Claude what you ordered. Searches are kept for 7 days, and lists that needed a visit for 30.
 - **A result says unknown:** the website couldn't be checked well enough to answer. It doesn't mean the tool is absent.
 
