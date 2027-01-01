@@ -1,1 +1,0 @@
-{"price_version":"example","currency":"USD","rates_usd_micros":{"lookup_site":5000,"search_sites":30000,"start_batch":5000,"live_site":30000,"live_page":10000},"rates_usd":{"lookup_site":"$0.005","search_sites":"$0.03","start_batch":"$0.005","live_site":"$0.03","live_page":"$0.01"},"charged_usd_micros":0}

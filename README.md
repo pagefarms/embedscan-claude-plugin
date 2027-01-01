@@ -65,7 +65,6 @@ The tool was on the website on the date shown. It doesn't show who pays for it o
 ## What the plugin contains
 
 - Five skills, which are plain text instructions: `get-started`, `check-your-list`, `find-companies`, `check-one-company` and `weekly-updates`.
-- A set of tests in `evals/`, which use made-up websites and never contact EmbedScan.
 - One connection to `https://embedscan.com/mcp`, the EmbedScan service. It receives the websites, lists, search filters and schedules you ask Claude to send.
 
 Lists you check are saved privately in your EmbedScan workspace for 7 days. The plugin runs no code on your computer, has no hooks and contacts no other service. EmbedScan's crawler may later visit websites you ask about so its public index stays current. The index doesn't include your name, account or list. See the [privacy policy](https://embedscan.com/privacy).
